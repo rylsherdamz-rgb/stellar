@@ -1,0 +1,4 @@
+warning: profiles for the non root package will be ignored, specify profiles at the workspace root:
+package:   /home/richie/stellar/contract/Cargo.toml
+workspace: /home/richie/stellar/Cargo.toml
+    Blocking waiting for file lock on build directory
